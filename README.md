@@ -59,18 +59,28 @@ Current focus:
 ### Core development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,php,c,cpp,js,ts,html,css" alt="Python, Java, PHP, C, C++, JavaScript, TypeScript, HTML and CSS" />
+  <img src="https://skillicons.dev/icons?i=python,java,php,c,cpp,js,ts,html,css,django,laravel" alt="Python, Java, PHP, C, C++, JavaScript, TypeScript, HTML, CSS, Django and Laravel" />
 </p>
 
 ### AI, machine learning & APIs
 
 <p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,fastapi" alt="PyTorch, TensorFlow, scikit-learn and FastAPI" />
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,fastapi,jupyter,numpy" alt="PyTorch, TensorFlow, scikit-learn, FastAPI, Jupyter Notebook and NumPy" />
 </p>
 <p>
   <img src="https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="Generative AI" />
   <img src="https://img.shields.io/badge/LLM_Applications-111827?style=for-the-badge" alt="LLM applications" />
   <img src="https://img.shields.io/badge/REST_APIs-2563EB?style=for-the-badge" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
+  <img src="https://img.shields.io/badge/XGBoost-337AB7?style=for-the-badge" alt="XGBoost" />
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/Transformers-FF9D00?style=for-the-badge" alt="Transformers" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge" alt="LangChain" />
+  <img src="https://img.shields.io/badge/LlamaIndex-6B4FBB?style=for-the-badge" alt="LlamaIndex" />
+  <img src="https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge" alt="Retrieval-Augmented Generation" />
+  <img src="https://img.shields.io/badge/AI_Agents-0F766E?style=for-the-badge" alt="AI agents" />
+  <img src="https://img.shields.io/badge/Neural_Network_Design-DB2777?style=for-the-badge" alt="Neural-network design" />
+  <img src="https://img.shields.io/badge/OpenAI_APIs-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI APIs" />
 </p>
 
 ### MLOps, automation & infrastructure
@@ -93,6 +103,8 @@ Current focus:
 <p>
   <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="Apache Spark" />
   <img src="https://img.shields.io/badge/Apache_Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black" alt="Apache Hadoop" />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
+  <img src="https://img.shields.io/badge/PL%2FpgSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PL/pgSQL" />
   <img src="https://img.shields.io/badge/Observability-6A737D?style=for-the-badge" alt="Observability" />
 </p>
 
