@@ -86,8 +86,25 @@ I work across the full path from data and experimentation to reliable model-powe
 ### Core development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,php,c,cpp,js,ts,html,css" alt="Python, Java, PHP, C, C++, JavaScript, TypeScript, HTML and CSS" />
+  <img src="https://skillicons.dev/icons?i=python,go,rust,java,php,c,cpp,bash" alt="Python, Go, Rust, Java, PHP, C, C++ and Bash" />
 </p>
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css,sass,react,nextjs,vue,svelte" alt="JavaScript, TypeScript, HTML, CSS, Sass, React, Next.js, Vue and Svelte" />
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,fastapi,spring,laravel,postgres,mysql,sqlite,mongodb,redis,graphql" alt="Node.js, FastAPI, Spring, Laravel, PostgreSQL, MySQL, SQLite, MongoDB, Redis and GraphQL" />
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,pnpm,vite" alt="Git, GitHub, VS Code, Postman, npm, pnpm and Vite" />
+</p>
+
+| Development area | Core capabilities |
+| --- | --- |
+| **Languages** | Python, JavaScript, TypeScript, Go, Rust, Java, PHP, C, C++, Bash, SQL, HTML, and CSS |
+| **Backend engineering** | REST APIs, FastAPI, Node.js services, Spring applications, Laravel, authentication, webhooks, background jobs, and service integration |
+| **Frontend engineering** | React, Next.js, Vue, Svelte, responsive interfaces, component systems, state management, and accessible UI development |
+| **Data & persistence** | PostgreSQL, MySQL, SQLite, MongoDB, Redis, schema design, SQL querying, migrations, caching, and data validation |
+| **Developer workflow** | Git, GitHub, VS Code, Postman, npm, pnpm, Vite, code review, testing, documentation, and API-first development |
 
 ### AI, machine learning & APIs
 
