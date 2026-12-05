@@ -58,15 +58,13 @@ Current focus:
 
 I work across the full path from data and experimentation to reliable model-powered products:
 
-| ML lifecycle | Stack and capabilities |
-| --- | --- |
-| **Data & experimentation** | Python, NumPy, pandas, Polars, PyArrow, Jupyter, Matplotlib, Seaborn, feature engineering, dataset validation, and reproducible notebooks |
-| **Classical ML** | scikit-learn, XGBoost, LightGBM, CatBoost, Optuna, supervised learning, unsupervised learning, feature selection, and model comparison |
-| **Deep learning** | PyTorch, TensorFlow, Keras, JAX, PyTorch Lightning, neural-network design, transfer learning, computer vision, and sequence modeling |
-| **Generative AI** | Hugging Face, Transformers, LangChain, LlamaIndex, OpenAI APIs, embeddings, prompt engineering, RAG, vector search, LLM applications, and AI agents |
-| **Evaluation & quality** | Offline evaluation, experiment tracking, TensorBoard, Evidently, error analysis, data quality checks, model/version lineage, and responsible AI practices |
-| **Serving & inference** | FastAPI, REST APIs, ONNX, BentoML, Triton Inference Server, Docker, batch inference, real-time inference, model packaging, and scalable service integration |
-| **MLOps & observability** | MLflow, DVC, Airflow, Ray, CI/CD, Kubernetes, Prometheus, Grafana, monitoring, logging, drift detection, and cloud-ready deployment |
+- **Data & experimentation:** Python, NumPy, pandas, Polars, PyArrow, Jupyter, Matplotlib, Seaborn, feature engineering, dataset validation, and reproducible notebooks
+- **Classical ML:** scikit-learn, XGBoost, LightGBM, CatBoost, Optuna, supervised learning, unsupervised learning, feature selection, and model comparison
+- **Deep learning:** PyTorch, TensorFlow, Keras, JAX, PyTorch Lightning, neural-network design, transfer learning, computer vision, and sequence modeling
+- **Generative AI:** Hugging Face, Transformers, LangChain, LlamaIndex, OpenAI APIs, embeddings, prompt engineering, RAG, vector search, LLM applications, and AI agents
+- **Evaluation & quality:** Offline evaluation, experiment tracking, TensorBoard, Evidently, error analysis, data quality checks, model/version lineage, and responsible AI practices
+- **Serving & inference:** FastAPI, REST APIs, ONNX, BentoML, Triton Inference Server, Docker, batch inference, real-time inference, model packaging, and scalable service integration
+- **MLOps & observability:** MLflow, DVC, Airflow, Ray, CI/CD, Kubernetes, Prometheus, Grafana, monitoring, logging, drift detection, and cloud-ready deployment
 
 <p>
   <img src="https://skillicons.dev/icons?i=numpy,pytorch,tensorflow,opencv" alt="NumPy, PyTorch, TensorFlow and OpenCV" />
@@ -101,13 +99,11 @@ I work across the full path from data and experimentation to reliable model-powe
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,pnpm,yarn,vite,jest,vitest" alt="Git, GitHub, VS Code, Postman, npm, pnpm, Yarn, Vite, Jest and Vitest" />
 </p>
 
-| Development area | Core capabilities |
-| --- | --- |
-| **Languages** | Python, JavaScript, TypeScript, Go, Rust, Java, PHP, C, C++, Bash, SQL, HTML, and CSS |
-| **Backend engineering** | REST APIs, FastAPI, Django, Flask, Express, NestJS, Node.js services, Spring applications, Laravel, authentication, webhooks, background jobs, WebSockets, and service integration |
-| **Frontend engineering** | React, Next.js, Vue, Svelte, Angular, Tailwind CSS, Bootstrap, responsive interfaces, component systems, state management, and accessible UI development |
-| **Data & persistence** | PostgreSQL, MySQL, SQLite, MongoDB, Redis, Firebase, Supabase, schema design, SQL querying, migrations, caching, and data validation |
-| **Developer workflow** | Git, GitHub, VS Code, Postman, npm, pnpm, Yarn, Vite, Jest, Vitest, code review, testing, documentation, and API-first development |
+- **Languages:** Python, JavaScript, TypeScript, Go, Rust, Java, PHP, C, C++, Bash, SQL, HTML, and CSS
+- **Backend engineering:** REST APIs, FastAPI, Django, Flask, Express, NestJS, Node.js services, Spring applications, Laravel, authentication, webhooks, background jobs, WebSockets, and service integration
+- **Frontend engineering:** React, Next.js, Vue, Svelte, Angular, Tailwind CSS, Bootstrap, responsive interfaces, component systems, state management, and accessible UI development
+- **Data & persistence:** PostgreSQL, MySQL, SQLite, MongoDB, Redis, Firebase, Supabase, schema design, SQL querying, migrations, caching, and data validation
+- **Developer workflow:** Git, GitHub, VS Code, Postman, npm, pnpm, Yarn, Vite, Jest, Vitest, code review, testing, documentation, and API-first development
 
 ### AI, machine learning & APIs
 
