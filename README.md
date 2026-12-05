@@ -54,6 +54,33 @@ Current focus:
 - Monitoring, logging, observability, and drift detection
 - Cloud infrastructure and automation for production AI systems
 
+## Machine learning specialty stack
+
+I work across the full path from data and experimentation to reliable model-powered products:
+
+| ML lifecycle | Stack and capabilities |
+| --- | --- |
+| **Data & experimentation** | Python, NumPy, pandas, Jupyter, Matplotlib, Seaborn, feature engineering, dataset validation, and reproducible notebooks |
+| **Classical ML** | scikit-learn, XGBoost, LightGBM, supervised learning, unsupervised learning, feature selection, and model comparison |
+| **Deep learning** | PyTorch, TensorFlow, Keras, neural-network design, transfer learning, computer vision, and sequence modeling |
+| **Generative AI** | Hugging Face, Transformers, embeddings, prompt engineering, RAG, vector search, LLM applications, and AI agents |
+| **Evaluation & quality** | Offline evaluation, experiment tracking, error analysis, data quality checks, model/version lineage, and responsible AI practices |
+| **Serving & inference** | FastAPI, REST APIs, ONNX, Docker, batch inference, real-time inference, model packaging, and scalable service integration |
+| **MLOps & observability** | MLflow, DVC, Airflow, CI/CD, Kubernetes, monitoring, logging, drift detection, and cloud-ready deployment |
+
+<p>
+  <img src="https://skillicons.dev/icons?i=numpy,pytorch,tensorflow,opencv" alt="NumPy, PyTorch, TensorFlow and OpenCV" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/Transformers-FF9D00?style=for-the-badge" alt="Transformers" />
+  <img src="https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX" />
+  <img src="https://img.shields.io/badge/XGBoost-337AB7?style=for-the-badge" alt="XGBoost" />
+  <img src="https://img.shields.io/badge/Weights_%26_Biases-FFBE00?style=for-the-badge&logo=weightsandbiases&logoColor=black" alt="Weights and Biases" />
+  <img src="https://img.shields.io/badge/DVC-945DD6?style=for-the-badge&logo=dvc&logoColor=white" alt="DVC" />
+</p>
+
 ## Technology radar
 
 ### Core development
@@ -95,6 +122,29 @@ Current focus:
   <img src="https://img.shields.io/badge/Apache_Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black" alt="Apache Hadoop" />
   <img src="https://img.shields.io/badge/Observability-6A737D?style=for-the-badge" alt="Observability" />
 </p>
+
+## Languages across my repositories
+
+The following languages and file formats are detected across my **65 owned GitHub repositories** using GitHub's repository language statistics. The inventory includes source code, notebooks, markup, stylesheets, queries, templates, and configuration languages.
+
+| Languages and formats | Languages and formats |
+| --- | --- |
+| C | C++ |
+| CSS | Dockerfile |
+| Go | Go Template |
+| HCL | Handlebars |
+| HTML | Java |
+| JavaScript | Jupyter Notebook |
+| Just | Less |
+| MDX | Makefile |
+| Nix | PHP |
+| PLpgSQL | PowerShell |
+| Python | Rich Text Format |
+| Rust | SCSS |
+| Shell | Smarty |
+| Starlark | Svelte |
+| TypeScript | Vue |
+| Astro | Batchfile |
 
 ## Engineering principles
 
