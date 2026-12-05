@@ -59,7 +59,7 @@ Current focus:
 ### Core development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,php,c,cpp,js,ts,html,css,django,laravel" alt="Python, Java, PHP, C, C++, JavaScript, TypeScript, HTML, CSS, Django and Laravel" />
+  <img src="https://skillicons.dev/icons?i=python,java,php,c,cpp,js,ts,nextjs,html,css,django,laravel" alt="Python, Java, PHP, C, C++, JavaScript, TypeScript, Next.js, HTML, CSS, Django and Laravel" />
 </p>
 
 ### AI, machine learning & APIs
@@ -72,6 +72,8 @@ Current focus:
   <img src="https://img.shields.io/badge/LLM_Applications-111827?style=for-the-badge" alt="LLM applications" />
   <img src="https://img.shields.io/badge/REST_APIs-2563EB?style=for-the-badge" alt="REST APIs" />
   <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
+  <img src="https://img.shields.io/badge/Supervised_Learning-2563EB?style=for-the-badge" alt="Supervised learning" />
+  <img src="https://img.shields.io/badge/Unsupervised_Learning-7C3AED?style=for-the-badge" alt="Unsupervised learning" />
   <img src="https://img.shields.io/badge/XGBoost-337AB7?style=for-the-badge" alt="XGBoost" />
   <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
   <img src="https://img.shields.io/badge/Transformers-FF9D00?style=for-the-badge" alt="Transformers" />
@@ -104,6 +106,7 @@ Current focus:
   <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="Apache Spark" />
   <img src="https://img.shields.io/badge/Apache_Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black" alt="Apache Hadoop" />
   <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
+  <img src="https://img.shields.io/badge/Expo_Go-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo Go" />
   <img src="https://img.shields.io/badge/PL%2FpgSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PL/pgSQL" />
   <img src="https://img.shields.io/badge/Observability-6A737D?style=for-the-badge" alt="Observability" />
 </p>
